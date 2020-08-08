@@ -1,3 +1,8 @@
+## 简介：
+由于之前README中引用的分区列表长时间不更新，我制作了一个新的分区列表。如果遇到此表未有的分区，很可能是Bilibili新推出的分区。
+
+新分区简易获取方式：在浏览器中确保已登录b站，打开http://member.bilibili.com/x/client/archive/pre网页，ctrl+F搜索分区名，分区名前面的id既是分区编号
+
 ## 1: 动画
 
 24: MAD·AMV
