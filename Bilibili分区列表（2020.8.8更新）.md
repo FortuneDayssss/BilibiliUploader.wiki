@@ -6,6 +6,12 @@
 1. 在浏览器中确保已登录b站，打开http://member.bilibili.com/x/client/archive/pre
 2. ctrl+F搜索分区名，分区名前面的id既是分区编号
 
+```
+例如搜索电子竞技，搜索到的“电子竞技”附近内容如下：
+{"id":171,"parent":4,"name":"电子竞技","description":"电子竞技游戏项目为主要内容的相关视频","desc":"电子竞技游戏项目为主要内容的相关视频","intro_original":"建议在简介和TAG中添加正确的游......
+
+171既是分区id
+```
 ## 1: 动画
 
 24: MAD·AMV
